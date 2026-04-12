@@ -19,6 +19,6 @@
 
 ## 🤝 Connect With Me
 - 📧 Email: anshsachinpandey2004@gmail.com  
-- 🔗 LinkedIn: [(add link)](https://www.linkedin.com/in/anshpandey24/)
+- 🔗 LinkedIn: [Ansh Pandey](https://www.linkedin.com/in/anshpandey24/)
 
 ⭐ *Always learning, building, and improving*
