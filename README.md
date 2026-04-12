@@ -1,12 +1,24 @@
-- 👋 Hi, I’m @Iansh24
-- 👀 I’m interested in coding
-- 🌱 I’m currently learning java
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# Hi 👋, I'm Ansh Pandey
 
-<!---
-Iansh24/Iansh24 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 🚀 About Me
+- 🎓 SE (IT) Student at Thakur College of Engineering and Technology  
+- 💻 Currently learning **Spring Boot & Backend Development**  
+- 🧠 Strong in **Data Structures & Algorithms (Java)**  
+- 📚 Exploring **System Design & Real-world Projects**
+
+## 🔧 Tech Stack
+- 💻 Languages: Java, HTML, CSS
+- 🌐 Backend: Spring Boot (Learning)
+- 📊 DSA: Proficient in Data Structures & Algorithms
+- 🛠 Tools: Git, GitHub, VS Code
+
+## 📈 Current Focus
+- Learning & Building backend projects using Spring Boot  
+- Improving problem-solving skills  
+- Preparing for SDE roles  
+
+## 🤝 Connect With Me
+- 📧 Email: anshsachinpandey2004@gmail.com  
+- 🔗 LinkedIn: [(add link)](https://www.linkedin.com/in/anshpandey24/)
+
+⭐ *Always learning, building, and improving*
