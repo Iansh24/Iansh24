@@ -1,7 +1,7 @@
 # Hi 👋, I'm Ansh Pandey
 
 ## 🚀 About Me
-- 🎓 SE (IT) Student at Thakur College of Engineering and Technology  
+- 🎓 TE (IT) Student at Thakur College of Engineering and Technology  
 - 💻 Currently learning **Spring Boot & Backend Development**  
 - 🧠 Strong in **Data Structures & Algorithms (Java)**  
 - 📚 Exploring **System Design & Real-world Projects**
